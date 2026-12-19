@@ -1,0 +1,42 @@
+name: Collaborator or Student Review
+description: Share work you have done with Saswata and a short review.
+title: "[Collaborator/Student Review] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submissions are public on GitHub as soon as they are created. Only closed reviews appear on the portfolio. Do not include passwords, private contact details, or other sensitive information.
+  - type: input
+    id: review_title
+    attributes:
+      label: Review title
+      description: Add a short title for your review.
+      placeholder: A short title
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      description: How did you work with Saswata?
+      options:
+        - Student
+        - Collaborator
+    validations:
+      required: true
+  - type: textarea
+    id: work_completed
+    attributes:
+      label: Work completed together
+      description: Describe the project or work you did together.
+      placeholder: Project, contributions, and timeframe
+    validations:
+      required: true
+  - type: textarea
+    id: review
+    attributes:
+      label: Your review
+      description: Write a short review of your experience.
+      placeholder: Your review
+    validations:
+      required: true
