@@ -7,12 +7,13 @@
   --coral:#ff5f2e;--ice:#8ddff5;
 }
 html{scroll-behavior:smooth;font-size:17px}
-body{background:var(--navy);color:var(--text);font-family:'EB Garamond',serif;overflow-x:hidden;cursor:none}
+body{background:var(--navy);color:var(--text);font-family:'EB Garamond',serif;overflow-x:hidden;cursor:auto}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gold-l);outline-offset:4px}
 
 /* ── cursor ── */
-#cursor{position:fixed;width:12px;height:12px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s;mix-blend-mode:difference}
-#cursor-ring{position:fixed;width:36px;height:36px;border:1px solid rgba(201,162,39,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .3s,height .3s}
+#cursor{display:none!important}
+#cursor-ring{display:none!important}
+a,button,.btn,.tab-btn,.el-card,.nation-card,.proj-card,.lore-card,.hobby-card,.nav-toggle,[style*="cursor:none"]{cursor:pointer!important}
 
 /* ── canvas ── */
 #starfield{position:fixed;inset:0;z-index:0;pointer-events:none}
